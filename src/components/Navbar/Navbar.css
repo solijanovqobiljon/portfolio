@@ -1,0 +1,52 @@
+.navbar {
+width: 100%;
+background-color: rgb(28, 23, 23);
+height: 60px;
+display: flex;
+  }
+  .logo{
+   max-width: 50%;
+   height: auto;
+   color: white;
+   display: flex;
+   align-items: center;
+   font-size: 25px;
+   font-weight: 700;
+   padding-left: 40px;
+   animation: slide 1s ease-out forwards;
+  }
+  @keyframes slide {
+    from {
+     transform: translateX(-400px);
+    }
+    to {
+      transform: translateX(0px);
+
+    }
+  }
+  .pages{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+max-width: 50%;
+height: auto;
+padding-left: 290px;
+  }
+  .nav-link{
+    color: rgb(201, 178, 178);
+    text-decoration: none;
+    transition: .5s;
+    height: 25px;
+  }
+  .nav-link:hover{
+    color: rgb(201, 178, 178);
+    text-decoration: none;
+    border-bottom: 1px solid lightgreen;
+    color: lightgreen;
+  }
+  .nav-link.active{
+    color: rgb(201, 178, 178);
+    text-decoration: none;
+    border-bottom: 1px solid lightgreen;
+    color: lightgreen;
+  }
